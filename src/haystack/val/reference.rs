@@ -44,7 +44,7 @@ impl Ref {
     /// Generate a new Ref based on a Ulid
     pub fn generate() -> Ref {
         Ref {
-            value: Ulid::new().to_string().into(),
+            value: Ulid::generate().to_string().into(),
             dis: None,
         }
     }
