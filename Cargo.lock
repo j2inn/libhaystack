@@ -382,7 +382,7 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "libhaystack"
-version = "4.2.0"
+version = "4.2.1"
 dependencies = [
  "chrono",
  "chrono-tz",
