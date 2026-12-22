@@ -1,6 +1,6 @@
 [package]
 name = "libhaystack"
-version = "4.2.0"
+version = "4.2.1"
 description = "Rust implementation of the Haystack 4 data types, defs, filter, units, and encodings"
 authors = ["J2 Innovations", "Radu Racariu <radur@j2inn.com>"]
 edition = "2024"
@@ -73,19 +73,17 @@ trio-decoding = ["zinc-decoding"]
 [dependencies]
 serde = "1.0"
 serde_json = "1.0"
-ulid = "1.2.1"
-getrandom = "0.3"
+ulid = "3.0.0"
 chrono = "0.4"
 chrono-tz = "0.10"
 regex = "1.12"
-dashmap = "6.1"
 
 [dev-dependencies]
 criterion = "0.8"
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 wasm-bindgen = "0.2"
-ulid = "1.2.1"
-getrandom = { version = "0.3", features = ["wasm_js"] }
+# Not used directly: selects the browser entropy source for ulid's RNG on wasm.
+getrandom = { version = "0.4", features = ["wasm_js"] }
 web-sys = { version = "0.3", features = ["console"] }
 console_error_panic_hook = "0.1"
